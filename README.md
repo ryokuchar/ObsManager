@@ -1,7 +1,7 @@
 # ObsManager
 ObsManager is a Windows 11 x64 tray app that manages the OBS Studio Replay Buffer for registered games. You can enable Replay Buffer integration per game and launch games from custom shortcuts.
 
-<img src="https://github.com/ryokuchar/ObsManager/blob/main/StatusAndActions.png" width="40%"> <img src="https://github.com/ryokuchar/ObsManager/blob/main/Games.png" width="54%">
+<img src="screenshots/StatusAndActions.png" width="40%"> <img src="screenshots/Games.png" width="54%">
 
 
 ## Download
